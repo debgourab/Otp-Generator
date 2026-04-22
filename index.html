@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced OTP Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>OTP Generator</h1>
+
+    <div id="otp">------</div>
+    <p id="timer">Valid for: 30s</p>
+
+    <button onclick="generateOTP()">Generate OTP</button>
+    <button onclick="copyOTP()">Copy OTP</button>
+
+    <input type="text" id="userInput" placeholder="Enter OTP">
+    <button onclick="verifyOTP()">Verify OTP</button>
+
+    <p id="result"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
